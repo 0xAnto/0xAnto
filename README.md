@@ -2,25 +2,22 @@
 
 <p align="center">
   <strong>I build AI systems and infrastructure for AI agents.</strong><br>
-  AI Engineer at <a href="https://inferhouse.com">Inferhouse</a> · Founding Engineer at <a href="https://svayattaforge.com">Svayatta Forge</a> · Chennai, India
 </p>
 
 <p align="center">
-  <a href="https://0xanto.xyz"><img src="https://img.shields.io/badge/web-0xanto.xyz-111111?style=flat-square" alt="Website"></a>
+  <a href="https://0xanto.xyz"><img src="https://img.shields.io/badge/portfolio-0xanto.xyz-111111?style=flat-square" alt="Website"></a>
   <a href="https://www.linkedin.com/in/0xanto"><img src="https://img.shields.io/badge/linkedin-0xanto-0A66C2?style=flat-square" alt="LinkedIn"></a>
-  <a href="https://x.com/0xAnto"><img src="https://img.shields.io/badge/x-@0xAnto-111111?style=flat-square&logo=x&logoColor=white" alt="X"></a>
+  <a href="https://x.com/0xAnto"><img src="https://img.shields.io/badge/@0xAnto-111111?style=flat-square&logo=x&logoColor=white" alt="X"></a>
   <a href="https://0xanto.xyz/resume.pdf"><img src="https://img.shields.io/badge/resume-pdf-555555?style=flat-square" alt="Resume"></a>
 </p>
 
-I'm an AI engineer at [Inferhouse](https://inferhouse.com), where I work forward-deployed with banks, fintechs and insurers: I scope the work with clients, then build and deploy AI into their systems. Part-time, I build tools that verify AI agents at [Svayatta Forge](https://svayattaforge.com). Before this, I spent four years at Kana Labs, now Xyra Labs, most recently as Head of Engineering: an on-chain perps exchange with over $2B in volume, a paymaster with over 370M sponsored transactions, and a cross-chain swap aggregator with over $1B in volume.
+I'm an AI engineer. I build agent systems and the backend behind them. My current work is on tools that verify AI agents: what an agent did, and whether a caller is one. Before this, I spent four years at Xyra Labs (formerly Kana Labs), most recently as Head of Engineering. My work there includes an on-chain perps exchange with over $2B in volume, a paymaster with over 370M sponsored transactions, and a cross-chain swap aggregator with over $1B in volume.
 
 ### Right now
 
-- **Inferhouse:** RAG over documents with source citations, AI agents with approval steps and audit trails, on-prem LLMs and fine-tuned open models
 - **Agent Custody:** a policy check before each tool call of an AI agent, and a signed receipt after it
 - **Tells:** detecting AI agents on live calls from voice and turn-taking evidence (early MVP)
 - Working agent-native: Claude Code and Codex in parallel tracks, with AI code review on pull requests
-
 ---
 
 ### AI work
