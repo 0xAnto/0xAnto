@@ -35,7 +35,7 @@ I'm an AI engineer. I build agent systems and the backend behind them. My curren
 | Project | What it is | Stack |
 | --- | --- | --- |
 | [**xyra.trade**](https://xyra.trade) | Fully on-chain order-book perps exchange on Aptos, with over $2B in lifetime volume. Led the build, from the Move protocol to the [`@xyra-trade/perps`](https://www.npmjs.com/package/@xyra-trade/perps) SDK. | Move · TypeScript |
-| **Vistapex** | Perps exchange with a Rust off-chain order book and matching engine, and zero-knowledge validity proofs of settlement batches, verified on Avalanche. Architect and lead until Nov 2026. | Rust |
+| **Vistapex** | Perps exchange with a Rust off-chain order book and matching engine, and zero-knowledge validity proofs of settlement batches, verified on Avalanche. Architect and lead until Oct 2026. | Rust |
 | [**move-integers**](https://github.com/0xAnto/move-integers) | Signed integer types (i8 to i256) for Move. The base of [AIP-130](https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-130-signed-integers-in-move.md), which Aptos accepted. | Move |
 | [**Kana Paymaster**](https://medium.com/xyra-labs/kana-paymaster-on-aptos-e414a37111d6) | Gas sponsorship for Aptos dApps via fee-payer transactions. Over 370M sponsored transactions. | TypeScript |
 | **Cross-chain swap aggregator** | Any-to-any token swaps across EVM and non-EVM chains. Over $1B in swap volume. | Move · Node.js |
